@@ -6,7 +6,6 @@
 - [ ] Docker support.
 - [ ] Save as [SingleFile](https://github.com/gildas-lormeau/SingleFile).
 - [ ] Sidebar navigation (with folder support).
-- [ ] Better UI (using Material UI).
 ### Longer Term Goals
 - [ ] Mobile app.
 - [ ] Browser extenstions.
