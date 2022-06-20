@@ -3,7 +3,6 @@
 ## Project Roadmap
 > (These are not 100% guaranteed, they're just idea's.)
 ### Shorter Term Goals
-- [ ] Docker support.
 - [ ] Save as [SingleFile](https://github.com/gildas-lormeau/SingleFile).
 - [ ] Sidebar navigation (with folder support).
 ### Longer Term Goals
