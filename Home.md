@@ -6,12 +6,12 @@
 - [ ] Save as [SingleFile](https://github.com/gildas-lormeau/SingleFile).
 - [ ] Updated demo version.
 - [ ] Import/Export support.
+- [ ] Browser extenstions.
+- [ ] Save as .warc extension.
 
 ### Longer Term Goals
 - [ ] Mobile app.
-- [ ] Browser extenstions.
 - [ ] Auto export as ePub/mobi for eReaders (using email or anything else...).
-- [ ] Save as .warc extension (as an extra format).
 - [ ] Design a logo.
 
 ### Finished Goals
